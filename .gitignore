@@ -1,0 +1,23 @@
+# Android Studio, Gradle, local SDK
+.gradle/
+.idea/
+*.iml
+local.properties
+.cxx/
+.externalNativeBuild/
+
+# Generated output
+build/
+**/build/
+*.apk
+*.aab
+
+# Key stores and local OS files
+*.jks
+*.keystore
+.DS_Store
+Thumbs.db
+captures/
+
+# Keep the official Gradle wrapper JAR in Git
+!gradle/wrapper/gradle-wrapper.jar
