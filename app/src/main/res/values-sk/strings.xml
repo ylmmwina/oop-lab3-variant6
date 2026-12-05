@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sudoku</string>
+    <string name="title">Sudoku</string>
+    <string name="subtitle">Malá prestávka na logiku ✨</string>
+    <string name="label_difficulty">OBTIAŽNOSŤ</string>
+    <string name="label_language">JAZYK</string>
+    <string name="new_game">Nová hra</string>
+    <string name="check">Skontrolovať</string>
+    <string name="hint">Pomoc</string>
+    <string name="erase">Vymazať</string>
+    <string name="status_welcome">Vyber políčko a stlač číslo.</string>
+    <string name="status_generating">Vytváram nové sudoku…</string>
+    <string name="status_incomplete">Všetky zadané čísla sú zatiaľ správne. Pokračuj!</string>
+    <string name="status_incorrect">Niektoré čísla sú nesprávne. Sú označené červenou.</string>
+    <string name="status_solved">Výborne! Sudoku je vyriešené 🎉</string>
+    <string name="status_hint">Jedno políčko bolo odhalené.</string>
+    <string name="status_finished">Hotovo! Na ďalšie hranie začni novú hru.</string>
+    <string name="status_no_hint">Nie je čo odhaliť.</string>
+    <string name="status_select_cell">Najprv vyber políčko na hracej ploche.</string>
+    <string name="status_locked">Toto číslo sa nedá zmeniť.</string>
+    <string name="status_entry">Číslo bolo zmenené.</string>
+    <string name="status_erased">Políčko bolo vymazané.</string>
+    <string name="status_generation_error">Sudoku sa nepodarilo vytvoriť. Skús to znova.</string>
+    <string name="progress">Vyplnené: %1$d / 81</string>
+    <string name="new_game_title">Začať novú hru?</string>
+    <string name="new_game_message">Aktuálne sudoku bude nahradené.</string>
+    <string name="confirm">Začať</string>
+    <string name="cancel">Zrušiť</string>
+    <string name="level_easy">Ľahká</string>
+    <string name="level_medium">Stredná</string>
+    <string name="level_hard">Ťažká</string>
+    <string name="lang_system">Jazyk systému</string>
+    <string name="lang_uk">Українська</string>
+    <string name="lang_en">English</string>
+    <string name="lang_sk">Slovenčina</string>
+    <string name="lang_ru">Русский</string>
+    <string name="board_description">Interaktívne sudoku deväť krát deväť. Dotkni sa políčka a vyber ho.</string>
+    <string-array name="difficulty_options">
+        <item>@string/level_easy</item><item>@string/level_medium</item><item>@string/level_hard</item>
+    </string-array>
+    <string-array name="language_options">
+        <item>@string/lang_system</item><item>@string/lang_uk</item><item>@string/lang_en</item><item>@string/lang_sk</item><item>@string/lang_ru</item>
+    </string-array>
+</resources>

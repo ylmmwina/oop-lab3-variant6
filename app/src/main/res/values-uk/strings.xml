@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Судоку</string>
+    <string name="title">Судоку</string>
+    <string name="subtitle">Невелика перерва для логіки ✨</string>
+    <string name="label_difficulty">СКЛАДНІСТЬ</string>
+    <string name="label_language">МОВА</string>
+    <string name="new_game">Нова гра</string>
+    <string name="check">Перевірити</string>
+    <string name="hint">Підказка</string>
+    <string name="erase">Очистити</string>
+    <string name="status_welcome">Обери клітинку й натисни цифру.</string>
+    <string name="status_generating">Створюємо нову головоломку…</string>
+    <string name="status_incomplete">Усі введені цифри правильні. Продовжуй!</string>
+    <string name="status_incorrect">Є помилки. Неправильні цифри підсвічено червоним.</string>
+    <string name="status_solved">Чудово! Судоку розв’язано 🎉</string>
+    <string name="status_hint">Одну клітинку відкрито.</string>
+    <string name="status_finished">Готово! Почни нову гру, щоб грати далі.</string>
+    <string name="status_no_hint">Більше нічого підказувати.</string>
+    <string name="status_select_cell">Спочатку обери клітинку на полі.</string>
+    <string name="status_locked">Цю цифру не можна змінити.</string>
+    <string name="status_entry">Цифру змінено.</string>
+    <string name="status_erased">Клітинку очищено.</string>
+    <string name="status_generation_error">Не вдалося створити головоломку. Спробуй ще раз.</string>
+    <string name="progress">Заповнено: %1$d / 81</string>
+    <string name="new_game_title">Почати нову гру?</string>
+    <string name="new_game_message">Поточну головоломку буде замінено.</string>
+    <string name="confirm">Почати</string>
+    <string name="cancel">Скасувати</string>
+    <string name="level_easy">Легкий</string>
+    <string name="level_medium">Середній</string>
+    <string name="level_hard">Складний</string>
+    <string name="lang_system">Мова системи</string>
+    <string name="lang_uk">Українська</string>
+    <string name="lang_en">English</string>
+    <string name="lang_sk">Slovenčina</string>
+    <string name="lang_ru">Русский</string>
+    <string name="board_description">Інтерактивне поле судоку дев’ять на дев’ять. Натисни на клітинку, щоб обрати її.</string>
+    <string-array name="difficulty_options">
+        <item>@string/level_easy</item><item>@string/level_medium</item><item>@string/level_hard</item>
+    </string-array>
+    <string-array name="language_options">
+        <item>@string/lang_system</item><item>@string/lang_uk</item><item>@string/lang_en</item><item>@string/lang_sk</item><item>@string/lang_ru</item>
+    </string-array>
+</resources>
