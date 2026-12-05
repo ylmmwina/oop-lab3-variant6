@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#F6F7FC</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="ink">#1D2541</color>
+    <color name="muted">#68728B</color>
+    <color name="primary">#5B58D6</color>
+    <color name="primary_dark">#433FAE</color>
+    <color name="light_primary">#F1F0FF</color>
+    <color name="divider">#E4E8F2</color>
+</resources>

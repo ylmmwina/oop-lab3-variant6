@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sudoku</string>
+    <string name="title">Sudoku</string>
+    <string name="subtitle">A little logic break ✨</string>
+    <string name="label_difficulty">DIFFICULTY</string>
+    <string name="label_language">LANGUAGE</string>
+    <string name="new_game">New game</string>
+    <string name="check">Check</string>
+    <string name="hint">Hint</string>
+    <string name="erase">Erase</string>
+    <string name="status_welcome">Select a cell and tap a number.</string>
+    <string name="status_generating">Creating a new puzzle…</string>
+    <string name="status_incomplete">All entered numbers are correct so far. Keep going!</string>
+    <string name="status_incorrect">Some numbers are incorrect. They are highlighted in red.</string>
+    <string name="status_solved">Perfect! You solved the puzzle 🎉</string>
+    <string name="status_hint">One cell has been revealed.</string>
+    <string name="status_finished">Puzzle complete! Start a new game to keep playing.</string>
+    <string name="status_no_hint">Nothing left to reveal.</string>
+    <string name="status_select_cell">First select a cell on the board.</string>
+    <string name="status_locked">This number cannot be changed.</string>
+    <string name="status_entry">Number updated.</string>
+    <string name="status_erased">Cell cleared.</string>
+    <string name="status_generation_error">Could not generate a puzzle. Please try again.</string>
+    <string name="progress">Filled: %1$d / 81</string>
+    <string name="new_game_title">Start a new game?</string>
+    <string name="new_game_message">The current puzzle will be replaced.</string>
+    <string name="confirm">Start</string>
+    <string name="cancel">Cancel</string>
+    <string name="level_easy">Easy</string>
+    <string name="level_medium">Medium</string>
+    <string name="level_hard">Hard</string>
+    <string name="lang_system">System</string>
+    <string name="lang_uk">Українська</string>
+    <string name="lang_en">English</string>
+    <string name="lang_sk">Slovenčina</string>
+    <string name="lang_ru">Русский</string>
+    <string name="board_description">Interactive nine by nine Sudoku board. Touch a cell to select it.</string>
+    <string-array name="difficulty_options">
+        <item>@string/level_easy</item><item>@string/level_medium</item><item>@string/level_hard</item>
+    </string-array>
+    <string-array name="language_options">
+        <item>@string/lang_system</item><item>@string/lang_uk</item><item>@string/lang_en</item><item>@string/lang_sk</item><item>@string/lang_ru</item>
+    </string-array>
+</resources>
